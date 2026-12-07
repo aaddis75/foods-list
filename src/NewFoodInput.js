@@ -9,6 +9,7 @@ const NewFoodInput = (props) => {
   const handleSubmit = (e) => {
     e.preventDefault();
     props.addFoodItem(food);
+     setFood("");
   };
 
   return (
