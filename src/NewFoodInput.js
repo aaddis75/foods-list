@@ -2,14 +2,19 @@ import React, { useState } from "react";
 
 const NewFoodInput = (props) => {
   const [food, setFood] = useState("");
+
   const updateFood = (e) => {
     setFood(e.target.value);
   };
 
   const handleSubmit = (e) => {
     e.preventDefault();
-    props.addFoodItem(food);
-     setFood("");
+
+    if (food !== "") {
+      props.addFoodItem(food);
+    }
+
+    setFood("");
   };
 
   return (
